@@ -1,0 +1,2 @@
+{"name":"game-store-react","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},
+"dependencies":{"react":"18.3.1","react-dom":"18.3.1","swiper":"11.2.6","bootstrap-icons":"1.11.3"},"devDependencies":{"vite":"5.4.14"}}
