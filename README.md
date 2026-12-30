@@ -15,6 +15,7 @@ Gameboy adalah katalog game yang menampilkan deal Steam dari CheapShark. Harga d
 Pastikan Node.js 18 atau lebih baru sudah terpasang, lalu jalankan dari folder proyek:
 
 ```bash
+cd game-store-v2
 npm install
 npm run dev
 ```
@@ -24,13 +25,14 @@ Vite akan menampilkan alamat lokal untuk membuka aplikasi.
 ## Build produksi
 
 ```bash
+cd game-store-v2
 npm run build
 ```
 
-Hasil build dibuat di folder `dist`.
+Hasil build dibuat di folder `game-store-v2/dist`.
 
 ## Sumber data
 
 - Daftar deal: [CheapShark API](https://www.cheapshark.com/api/1.0/deals?storeID=1&pageSize=60)
 - Gambar game: Steam CDN, dengan thumbnail CheapShark sebagai fallback.
-- Logo Gameboy transparan: `public/gameboy-face.png`.
+- Logo Gameboy transparan: `game-store-v2/public/gameboy-face.png`.
