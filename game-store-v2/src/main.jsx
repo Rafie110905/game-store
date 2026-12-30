@@ -43,7 +43,7 @@ function FeatureBanner({ g }) {
   </picture>
     <div className="promo-shade" />
     {g.discount > 0 && <span className="discount-tag promo-discount">-{g.discount}%</span>}
-    <div className="promo-content"><span className="promo-kicker"><i className="bi bi-lightning-charge-fill" /> DEAL PILIHAN PORTAL</span>
+    <div className="promo-content"><span className="promo-kicker"><i className="bi bi-lightning-charge-fill" /> DEAL PILIHAN GAMEBOY</span>
       <h1>{g.title}</h1>
       <div className="promo-pricing">{g.discount > 0 && <s>{rp(g.price)}</s>}<b>{rp(g.sale)}</b></div>
       <a className="promo-button" href={g.buy} target="_blank" rel="noreferrer">Buy di Steam <i className="bi bi-arrow-up-right" /></a>
@@ -71,7 +71,7 @@ function App() {
   return <Store.Provider value={{ library, setLibrary, bag, setBag }}>
     <div className="announcement"><span><i className="bi bi-stars" /> Harga game favoritmu, sekarang dalam Rupiah.</span><span className="announcement-note">Promo game pilihan, tiap hari</span></div>
     <header className="topbar"><div className="brand-group">
-      <strong className="brand"><span className="brand-mark"><i className="bi bi-controller" /></span> portal<span className="brand-accent">.</span></strong>
+      <strong className="brand"><span className="brand-mark"><img src="/gameboy-face.png" alt="" /></span> Game<span className="brand-accent">boy</span></strong>
     </div><nav className="top-nav" aria-label="Navigasi utama">{Object.keys(refs).map((n, i) => <button className={i === 0 ? 'nav-current' : ''} key={n} onClick={() => go(n)}>
       {n === 'Home' ? 'Store' : n === 'Categories' ? 'Jelajahi' : n === 'My Library' ? 'Favorit' : 'Keranjang'}
     </button>)}</nav><label className="search-box header-search"><i className="bi bi-search" /><input aria-label="Cari game" placeholder="Cari game..." value={query} onChange={e => setQuery(e.target.value)} /></label><div className="header-actions">
@@ -104,7 +104,7 @@ function App() {
         <p className="checkout-note">Pembayaran diselesaikan di Steam. Tombol “Beli di Steam” membuka halaman game terkait.</p>
         <p><b>{items.length} item, total {rp(items.reduce((t, g) => t + net(g), 0))}</b></p>
       </section>
-      <footer><span className="brand"><span className="brand-mark"><i className="bi bi-controller" /></span> portal<span className="brand-accent">.</span></span><span>Harga game terbaik, satu tempat.</span><span>Data harga: <a href="https://www.cheapshark.com" target="_blank" rel="noreferrer">CheapShark</a></span></footer>
+      <footer><span className="brand"><span className="brand-mark"><img src="/gameboy-face.png" alt="" /></span> Game<span className="brand-accent">boy</span></span><span>Harga game terbaik, satu tempat.</span><span>Data harga: <a href="https://www.cheapshark.com" target="_blank" rel="noreferrer">CheapShark</a></span></footer>
     </main>
   </Store.Provider>;
 }

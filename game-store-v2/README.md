@@ -1,0 +1,36 @@
+# Gameboy
+
+Gameboy adalah katalog game yang menampilkan deal Steam dari CheapShark. Harga ditampilkan dalam Rupiah sebagai perkiraan.
+
+## Fitur
+
+- Jelajahi dan cari game, lalu filter berdasarkan diskon, harga, atau rating.
+- Lihat harga, gambar, dan rating game.
+- Simpan game ke Favorit atau Keranjang selama sesi halaman aktif.
+- Buka halaman game di Steam melalui tombol **Buy** atau **Beli di Steam**. Jika ID Steam tidak tersedia, tautan memakai redirect CheapShark.
+- Lihat estimasi total harga item di keranjang. Pembelian dan pembayaran dilakukan di Steam.
+
+## Menjalankan secara lokal
+
+Pastikan Node.js 18 atau lebih baru sudah terpasang, lalu jalankan dari folder proyek:
+
+```bash
+npm install
+npm run dev
+```
+
+Vite akan menampilkan alamat lokal untuk membuka aplikasi.
+
+## Build produksi
+
+```bash
+npm run build
+```
+
+Hasil build dibuat di folder `dist`.
+
+## Sumber data
+
+- Daftar deal: [CheapShark API](https://www.cheapshark.com/api/1.0/deals?storeID=1&pageSize=60)
+- Gambar game: Steam CDN, dengan thumbnail CheapShark sebagai fallback.
+- Logo Gameboy transparan: `public/gameboy-face.png`.

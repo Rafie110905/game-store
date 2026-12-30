@@ -44,8 +44,9 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .brand-group, .header-actions, .header-action, .brand { display: flex; align-items: center; }
 .brand-group { flex: 0 0 auto; }
 .brand { gap: 9px; font: 700 22px 'Space Grotesk', sans-serif; letter-spacing: -.8px; }
-.brand-mark { width: 30px; height: 30px; display: inline-grid; place-items: center; border-radius: 7px; background: var(--accent); color: #101719; font-size: 17px; }
-.brand-accent { color: var(--accent); margin-left: -9px; }
+.brand-mark { width: 30px; height: 30px; display: inline-grid; place-items: center; overflow: hidden; border-radius: 50%; }
+.brand-mark img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.brand-accent { color: var(--accent); }
 .header-action { border: 0; background: transparent; padding: 8px; color: var(--muted); }
 .header-action:hover { color: var(--text); background: var(--panel-light); }
 .top-nav { display: flex; align-items: center; gap: 4px; margin-right: auto; }
@@ -150,7 +151,7 @@ td button { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px
 .bag-section > .checkout-note { margin-bottom: 0; color: var(--muted); font-size: 12px; text-align: left; }
 footer { max-width: 1500px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 25px 38px 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 footer .brand { color: var(--text); font-size: 16px; }
-footer .brand-mark { width: 24px; height: 24px; border-radius: 7px; font-size: 13px; }
+footer .brand-mark { width: 24px; height: 24px; }
 footer a { color: var(--accent); }
 
 @media (min-width: 1450px) {
