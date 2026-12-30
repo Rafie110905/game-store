@@ -1,8 +1,8 @@
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay, EffectFade, Navigation, Pagination } from 'swiper/modules';
-import 'swiper/css'; import 'swiper/css/effect-fade'; import 'swiper/css/navigation'; import 'swiper/css/pagination';
+import { Autoplay, Navigation, Pagination } from 'swiper/modules';
+import 'swiper/css'; import 'swiper/css/navigation'; import 'swiper/css/pagination';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 import './style.css';
 
@@ -80,8 +80,8 @@ function App() {
     </div></header>
     <main>
       <section className="hero-section" ref={refs.Home}>{error && <p className="error-message">{error}</p>}
-        {featuredGames.length > 0 && <Swiper className="hero-slider" modules={[Autoplay, EffectFade, Navigation, Pagination]} effect="fade" fadeEffect={{ crossFade: true }}
-          autoplay={{ delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }} loop={featuredGames.length > 1} speed={1000}
+        {featuredGames.length > 0 && <Swiper className="hero-slider" modules={[Autoplay, Navigation, Pagination]}
+          autoplay={{ delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }} loop={featuredGames.length > 1} speed={600}
           navigation pagination={{ clickable: true, dynamicBullets: true, dynamicMainBullets: 5 }} grabCursor slidesPerView={1}>
           {featuredGames.map(g => <SwiperSlide key={g.id}><FeatureBanner g={g} /></SwiperSlide>)}</Swiper>}
       </section>
