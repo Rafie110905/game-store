@@ -182,11 +182,12 @@ footer a { color: var(--accent); }
   .top-nav button { flex: 0 0 auto; padding: 8px 12px; white-space: nowrap; }
   section { scroll-margin-top: 120px; }
   .hero-slider { width: calc(100% - 24px); margin-top: 12px; }
-  .promo-banner { height: 440px; }
-  .promo-art { right: 0; bottom: auto; height: 195px; }
-  .promo-cover { object-fit: contain; object-position: center top; }
-  .promo-shade { background: linear-gradient(180deg, rgba(10,12,14,.04) 0%, rgba(10,12,14,.08) 58%, #202326 100%); }
-  .promo-content { right: 18px; bottom: 20px; left: 20px; width: auto; }
+  .promo-banner { height: auto; }
+  .promo-art { position: relative; inset: auto; height: auto; }
+  .promo-cover { position: relative; inset: auto; width: 100%; height: auto; object-fit: contain; object-position: center top; }
+  .game-art-placeholder.promo-cover { aspect-ratio: 16 / 9; }
+  .promo-shade { display: none; }
+  .promo-content { position: relative; right: auto; bottom: auto; left: auto; width: auto; padding: 18px 20px 20px; }
   .promo-content h1 { margin: 9px 0 12px; font-size: clamp(24px, 7vw, 30px); letter-spacing: -.8px; }
   .promo-discount { top: 12px; right: 12px; padding: 7px 9px; font-size: 13px; }
   .promo-pricing { margin-bottom: 5px; }
